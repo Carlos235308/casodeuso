@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Escenario de Caso de Uso</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #e6e6e6;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.sub {
+    text-align: right;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 6px;
+    font-size: 14px;
+}
+
+th {
+    background: #d9d9d9;
+    text-align: left;
+    width: 20%;
+}
+
+.section {
+    background: #2f4f6f;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+}
+
+textarea, input {
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: Arial;
+}
+
+.btn {
+    display: block;
+    margin: 15px auto;
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+@media print {
+    .btn {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Escenario de Caso de Uso</h1>
+<div class="sub">Basado en Kendall, K. & Kendall, J. (2011)</div>
+
+<button class="btn" onclick="window.print()">Imprimir / Guardar PDF</button>
+
+<table>
+<tr>
+<th>Nombre del caso de uso</th>
+<td><input></td>
+<th>ID Único</th>
+<td><input></td>
+</tr>
+
+<tr><th>Área</th><td colspan="3"><input></td></tr>
+<tr><th>Actor(es)</th><td colspan="3"><input></td></tr>
+<tr><th>Interesados</th><td colspan="3"><input></td></tr>
+
+<tr>
+<th>Nivel</th><td><input></td>
+<th>Tipo</th><td>
+<label><input type="checkbox"> Externo</label>
+<label><input type="checkbox"> Temporal</label>
+</td>
+</tr>
+
+<tr><th>Descripción</th><td colspan="3"><textarea rows="2"></textarea></td></tr>
+<tr><th>Evento desencadenador</th><td colspan="3"><textarea rows="2"></textarea></td></tr>
+
+<tr>
+<th>Tipo de desencadenador</th>
+<td colspan="3">
+<label><input type="checkbox"> Externo</label>
+<label><input type="checkbox"> Temporal</label>
+</td>
+</tr>
+</table>
+
+<div class="section">Pasos realizados (ruta principal)</div>
+
+<table>
+<tr>
+<th style="width:60%">Pasos realizados</th>
+<th>Información para los pasos</th>
+</tr>
+
+<tr><td><textarea rows="2" placeholder="1. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="2. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="3. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="4. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="5. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="6. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="7. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="8. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="9. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="10. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="11. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+<tr><td><textarea rows="2" placeholder="12. ..."></textarea></td><td><textarea rows="2"></textarea></td></tr>
+</table>
+
+<table>
+<tr><th>Precondiciones</th><td><textarea rows="2"></textarea></td></tr>
+<tr><th>Postcondiciones</th><td><textarea rows="2"></textarea></td></tr>
+<tr><th>Suposiciones</th><td><textarea rows="2"></textarea></td></tr>
+<tr><th>Garantía de éxito</th><td><textarea rows="2"></textarea></td></tr>
+<tr><th>Garantía mínima</th><td><textarea rows="2"></textarea></td></tr>
+<tr><th>Requerimientos cumplidos</th><td><textarea rows="2"></textarea></td></tr>
+<tr><th>Cuestiones pendientes</th><td><textarea rows="2"></textarea></td></tr>
+<tr><th>Prioridad</th><td><input></td></tr>
+<tr><th>Riesgo</th><td><input></td></tr>
+</table>
+
+</div>
+
+</body>
+</html>
